@@ -1,0 +1,22 @@
+/* import all files */
+@import "assets/css/body.css";
+@import "assets/css/header.css";
+@import "assets/css/main.css";
+@import "assets/css/footer.css";
+
+
+* {
+    color: white;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@keyframes movermain {
+    from {
+        transform: translateY(0vh);
+    }
+    to {
+        transform: translateY(80vh); /* Se mueve el 80% de la pantalla */
+    }
+}

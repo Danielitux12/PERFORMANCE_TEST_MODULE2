@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module HTML y CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="title" >Rock band</h1>
+        <nav class="nav_header">
+            <ion-icon class="icon_menu" name="reorder-four-outline"></ion-icon>
+            <ul class="options">
+                <li><a class="a_menu" href="#events">Events</a></li>
+                <li><a class="a_menu" href="#about">About</a></li>
+                <li><a class="a_menu" href="#music">Music</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Rock the nigth - Upcoming tour</h2>
+            <a href="#events">View events</a>
+        </section>
+
+        <section id="events" class="events">
+            <h2>Upcoming Events</h2>
+            <div class="container">
+                <p class="specifications" >Date</p>
+                <p class="specifications" >Ticket</p>
+                <article class="event-one">
+                    <ul>
+                        <li>
+                            <p>Barranquilla</p>
+                            <p>10/05/2026</p>
+                            <p class="place">Malecon</p>
+                        </li>
+                    </ul>
+                    <a class="a_events">Buy Now</a>
+                </article>
+
+                <article class="event-two" >
+                    <ul>
+                        <li>
+                            <p>Bogota</p>
+                            <p>20/05/2026</p>
+                            <p class="place">Movistar Arena</p>
+                        </li>
+                    </ul>
+                    <a class="a_events">Buy Now</a>
+                </article>
+
+                <article class="event-three" >
+                    <ul>
+                        <li>
+                            <p>Cali</p>
+                            <p>28/05/2026</p>
+                            <p class="place">Plaza de la paz</p>
+                        </li>
+                    </ul>
+                    <a class="a_events">Buy Now</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <img src="./assets/photos/img-2.jpg" alt="band photo">
+            <article class="article_about" >
+                <h2>About the band</h2>
+                <p class="p_about">Shattered Riffs is a high-energy rock band known for powerful live performances and raw sound.</p>
+            </article>
+        </section>
+        
+        <section class="multimedia">
+            <h2>Multimedia</h2>
+            <article class="photos">
+                <img src="./assets/photos/img-3.jpg">
+                <img src="./assets/photos/img-4.jpg">
+                <img src="./assets/photos/img-5.jpg">
+                <img src="./assets/photos/img-6.jpg">
+                <img src="./assets/photos/img-7.jpg">
+                <img src="./assets/photos/img-8.jpg">
+            </article>
+        </section>
+
+        <section id="music" class="music">
+            <ul>
+                <li>
+                    <p>"Bohemian Rhapsody" - Queen.</p>
+                    <p>"Rock And Roll" - Led Zeppelin.</p>
+                    <p>"Sweet Child o' Mine" - Guns N' Roses.</p>
+                    <p>"Smells Like Teen Spirit" - Nirvana.</p>
+                    <p>"Hey Jude" - The Beatles.</p>
+                </li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Performance test 2026 ©</p>
+        </footer>
+    </main>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>

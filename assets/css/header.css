@@ -1,0 +1,39 @@
+/* ----------Header for phone----------*/
+header {
+    position: fixed;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgb(0, 0, 0);
+    border: 2px solid white;
+}
+.title {
+    margin: 4vw;
+    font-size: 5vw;
+}
+.icon_menu {
+    margin: 0 3vw;
+    font-size: 6vw;
+}
+.options {
+    position: relative;
+    top: -100px;
+    display: none;
+    list-style: none;
+}
+.a_menu {
+    padding: 0 2vw;
+    font-size: 3.5vw;
+    text-decoration: none;
+}
+.nav_header:hover {
+    .options {
+        display: flex;
+        justify-content: space-between;
+        top: 0;
+    }
+    .icon_menu {
+        display: none;
+    }
+}
